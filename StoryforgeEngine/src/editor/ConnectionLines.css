@@ -1,0 +1,4 @@
+.connection-lines {
+  pointer-events: none;
+  z-index: 0;
+}

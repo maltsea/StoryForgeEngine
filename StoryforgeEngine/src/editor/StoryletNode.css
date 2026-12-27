@@ -1,0 +1,91 @@
+.storylet-node {
+  position: absolute;
+  width: 180px;
+  background: white;
+  border: 2px solid #333;
+  border-radius: 8px;
+  cursor: move;
+  user-select: none;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.storylet-node:hover {
+  box-shadow: 3px 3px 12px rgba(0, 0, 0, 0.3);
+  border-color: #007bff;
+}
+
+.storylet-node.selected {
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+.storylet-node.dragging {
+  opacity: 0.8;
+  cursor: grabbing;
+  z-index: 1000;
+}
+
+.storylet-header {
+  padding: 10px;
+  background: #f8f9fa;
+  border-bottom: 1px solid #dee2e6;
+  border-radius: 6px 6px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.storylet-header h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #212529;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pinned-badge {
+  font-size: 12px;
+}
+
+.storylet-content {
+  padding: 10px;
+  min-height: 50px;
+  font-size: 12px;
+  color: #495057;
+}
+
+.storylet-content p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.storylet-content .empty {
+  color: #adb5bd;
+  font-style: italic;
+}
+
+.storylet-footer {
+  padding: 8px 10px;
+  background: #f8f9fa;
+  border-top: 1px solid #dee2e6;
+  border-radius: 0 0 6px 6px;
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  font-size: 10px;
+  padding: 2px 6px;
+  background: #e9ecef;
+  border-radius: 3px;
+  color: #495057;
+}
+
+.badge.condition {
+  background: #fff3cd;
+  color: #856404;
+}
